@@ -1,0 +1,23 @@
+# 大文件/模型
+outputs_qwen_vl_lora_ocr/
+*.safetensors
+*.pt
+*.bin
+*.pth
+*.h5
+*.pkl
+
+# 数据
+data/
+datasets/
+checkpoints/
+models/
+
+# Python
+__pycache__/
+env/
+venv/
+.venv/
+
+# 系统
+.DS_Store
